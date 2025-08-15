@@ -75,8 +75,8 @@ class CrossFormerPolicy(Node):
         t0 = time.time()
         self.get_logger().info("Loading CrossFormer pretrained checkpoint…")
         # You can swap this URI for a local path/checkpoint if needed.
-        self.model = CrossFormerModel.load_pretrained("hf://rail-berkeley/crossformer")
-        #self.model = CrossFormerModel.load_pretrained("models/crossformer")
+        #self.model = CrossFormerModel.load_pretrained("hf://rail-berkeley/crossformer")
+        self.model = CrossFormerModel.load_pretrained("models/crossformer")
 
         self.rng = jax.random.PRNGKey(0)
         self.get_logger().info(f"CrossFormer loaded in {time.time() - t0:.2f}s")
